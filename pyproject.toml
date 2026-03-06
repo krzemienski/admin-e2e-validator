@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "admin-e2e-validator"
+version = "0.1.0"
+description = "End-to-end validation framework for admin panels with evidence capture at every step"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+admin-validator = "admin_e2e_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
